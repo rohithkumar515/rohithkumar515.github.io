@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gurram Rohith Kumar | Design Verification</title>
+<meta name="claude:search" content="Personal portfolio website of Gurram Rohith Kumar, aiming for VLSI design verification engineering. Shows a UART waveform, skills, Verilog projects, training with live durations, education, publication, certifications and contacts.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f8fb;--panel:#fff;--ink:#12233d;--mute:#52627a;--line:#d5deea;--accent:#1256c4;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1626;--panel:#132138;--ink:#e8eff9;--mute:#a3b4cc;--line:#273a59;--accent:#6fb1ff;--on:#08111f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c1626;--panel:#132138;--ink:#e8eff9;--mute:#a3b4cc;--line:#273a59;--accent:#6fb1ff;--on:#08111f;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.2;margin:0}
+h1{font-size:clamp(2.2rem,7vw,4.2rem)}h2{font-size:1.7rem;margin-bottom:24px}h3{font-size:1.1rem}
+a{color:var(--accent)}a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:9;display:flex;gap:20px;overflow-x:auto;padding:14px max(20px,calc(50% - 480px));white-space:nowrap}
+nav a{text-decoration:none;color:var(--mute);font-weight:500}nav a:hover,nav a.on{color:var(--accent)}
+main,footer{max-width:1000px;margin:auto;padding:0 20px}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+.lead{font-size:1.15rem;color:var(--mute);max-width:62ch}
+.btn{display:inline-block;padding:10px 18px;border:1px solid var(--accent);border-radius:6px;margin:0 8px 8px 0;text-decoration:none;font-weight:600}
+.btn.main{background:var(--accent);color:var(--on)}
+.wave{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;margin-top:28px;overflow-x:auto}
+.wave svg{display:block;width:100%;min-width:560px}
+.wave p{margin:8px 0 0;color:var(--mute);font-size:.9rem}
+#trace{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.stats{display:flex;flex-wrap:wrap;gap:16px 48px;margin-top:28px}
+.stats b{display:block;font:700 1.5rem "Space Grotesk",sans-serif}.stats span{color:var(--mute)}
+dl{margin:0}.row{display:grid;grid-template-columns:220px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+dt{font-weight:600}dd{margin:0;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px}
+article{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px}
+article ul{padding-left:18px;color:var(--mute)}
+.time{border-left:2px solid var(--accent);padding-left:20px;margin-bottom:28px}
+.time p{margin:4px 0;color:var(--mute)}
+footer{padding-block:48px;overflow-wrap:anywhere}
+@media(max-width:640px){.row{grid-template-columns:1fr;gap:2px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#trace{animation:none;stroke-dashoffset:0}}
+#about{--ink:#f2f7ff;--mute:#b4c6e2;--line:#2b4268;--panel:#0b162a;--accent:#5ee0ff;--on:#06101f;color:var(--ink);margin-top:20px;padding:56px clamp(18px,5vw,48px);border:0;border-radius:24px;background:radial-gradient(circle at 85% 0,#2448a8 0,transparent 55%),linear-gradient(#ffffff0a 1px,transparent 1px) 0 0/100% 32px,linear-gradient(90deg,#ffffff0a 1px,transparent 1px) 0 0/32px 100%,#0d1b34}
+#about h3{color:var(--accent);margin:10px 0}
+#trace{filter:drop-shadow(0 0 5px var(--accent));animation:draw 5s linear infinite}
+@keyframes draw{70%,100%{stroke-dashoffset:0}}
+#bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:100%;background:var(--accent);transform-origin:left;transform:scaleX(0);z-index:11}
+h2::after{content:"";display:block;width:48px;height:4px;border-radius:4px;background:var(--accent);margin-top:8px}
+article{transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;align-items:flex-start}
+article:hover{transform:translateY(-6px);border-color:var(--accent);box-shadow:0 16px 32px #1256c42e}
+article ul{flex:1}
+.row{transition:background .2s,padding .2s}.row:hover{background:var(--panel);padding-inline:12px}
+.btn,article a,dd a,footer a{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border:1px solid var(--accent);border-radius:99px;font-weight:600;text-decoration:none;transition:background .25s,color .25s,transform .2s}
+dd a{margin-left:8px;padding:3px 12px}footer a{margin:0 6px 10px 0}
+article a::after,dd a::after,footer a::after{content:"↗";transition:transform .2s}
+.btn:hover,article a:hover,dd a:hover,footer a:hover{background:var(--accent);color:var(--on);transform:translateY(-2px)}
+a:hover::after{transform:translate(3px,-3px)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}#trace{animation:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Training</a><a href="#education">Education</a><a href="#awards">Publications</a><a href="#contact">Contact</a></nav>
+<main>
+<section id="about">
+<h1>Gurram Rohith Kumar</h1>
+<h3>Design Verification Engineer (Entry Level), VLSI</h3>
+<p class="lead">ECE graduate (2026) with hands-on Verilog RTL projects, testbench development and waveform debugging. Currently training in Advanced SoC Design and Verification at KT Semicon, and seeking an entry-level design/SoC verification role.</p>
+<a class="btn main" href="#contact">Contact me</a><a class="btn" href="https://github.com/rohithkumar515" target="_blank" rel="noopener">View GitHub</a>
+<div class="wave"><svg id="wave" viewBox="0 0 660 100" role="img" aria-label="UART frame sending the letter R"></svg><p>A UART frame sending “R” (0x52): start bit, 8 data bits LSB first, even parity, stop bit.</p></div>
+<div class="stats">
+<div><b data-since="2026-06"></b><span>SoC verification training</span></div>
+<div><b>5</b><span>Verilog projects</span></div>
+<div><b>3</b><span>Certifications</span></div>
+<div><b>8.16/10</b><span>B.Tech CGPA</span></div>
+</div>
+</section>
+<section id="skills"><h2>Skills</h2><dl id="sk"></dl></section>
+<section id="projects"><h2>Projects</h2><div class="grid" id="pr"></div></section>
+<section id="experience"><h2>Training</h2>
+<div class="time"><h3>Advanced SoC Design and Verification Trainee</h3><p>KT Semicon</p><p>Jun 2026 – Present (<span data-since="2026-06"></span>)</p><p>Strengthening RTL design, digital systems and simulation-based functional verification.</p></div>
+<div class="time"><h3>Design Verification Training</h3><p>Practiced Verilog RTL coding, developed testbenches, ran simulations and debugged RTL using waveforms.</p></div>
+</section>
+<section id="education"><h2>Education</h2>
+<div class="time"><h3>B.Tech, Electronics and Communication Engineering</h3><p>T K R College of Engineering and Technology</p><p>2022 – 2026, CGPA 8.16/10</p></div>
+<div class="time"><h3>Intermediate, Telangana State Board</h3><p>Pragathi Junior College</p><p>2020 – 2022, 88%</p></div>
+</section>
+<section id="awards"><h2>Publication and conference</h2>
+<article><h3>Design of Voting Machine using Verilog HDL</h3><p>Presented at the 1st IEEE International Conference on Intelligent Electronics &amp; Computational System (IECS 2026), VIT Bhopal University, 17–18 July 2026. Received the IEEE Certificate of Presentation.</p><a href="https://drive.google.com/file/d/1hlaYHWItyjQSfVR9jfBtcD0s5uGygLOM/view?usp=sharing" target="_blank" rel="noopener">View publication document</a></article>
+<h2 style="margin-top:40px">Certifications</h2>
+<dl>
+<div class="row"><dt>NPTEL</dt><dd>System Design Through Verilog, 8 weeks, score 80%. <a href="https://drive.google.com/file/d/16rakIYPJmRZ4gIMnoNtcrssP25D3irHQ/view?usp=sharing" target="_blank" rel="noopener">Certificate</a></dd></div>
+<div class="row"><dt>Internshala</dt><dd>VLSI Design Training, 8 weeks, top performer, score 90%. <a href="https://drive.google.com/file/d/12h2f1lY22Q63YOVpcwuP7W2aXKB1rJlt/view?usp=sharing" target="_blank" rel="noopener">Certificate</a></dd></div>
+<div class="row"><dt>NIELIT</dt><dd>VLSI for Beginners, 5 days, May 2025. <a href="https://drive.google.com/file/d/17S7sYqTbSnhGpiCrmhlN0r3r2A5EyMev/view?usp=sharing" target="_blank" rel="noopener">Certificate</a></dd></div>
+</dl>
+</section>
+</main>
+<footer id="contact"><h2>Contact</h2>
+<p><a href="mailto:kumargurramrohith@gmail.com">kumargurramrohith@gmail.com</a><br><a href="tel:+919014659405">+91 9014659405</a><br><a href="https://www.linkedin.com/in/gurramrohithkumar05" target="_blank" rel="noopener">linkedin.com/in/gurramrohithkumar05</a><br><a href="https://github.com/rohithkumar515" target="_blank" rel="noopener">github.com/rohithkumar515</a></p>
+</footer>
+<script>
+const $=id=>document.getElementById(id);
+// LinkedIn-style duration: counts both start and current month
+function since(s){const[y,m]=s.split('-').map(Number),d=new Date(),t=(d.getFullYear()-y)*12+d.getMonth()+1-m+1,a=Math.floor(t/12),b=t%12;
+return[a?a+(a>1?' yrs':' yr'):'',b?b+(b>1?' mos':' mo'):''].join(' ').trim()}
+document.querySelectorAll('[data-since]').forEach(e=>e.textContent=since(e.dataset.since));
+
+$('sk').innerHTML=[
+['Design verification','Functional verification, testbench development, directed testing, RTL simulation, functional checking'],
+['Debugging','Waveform analysis, RTL debugging, loopback testing, parity and stop-bit checking'],
+['RTL design','Verilog HDL, RTL coding, FSMs, FIFO architecture, clock-domain crossing, clock and reset concepts'],
+['SystemVerilog fundamentals','Data types, arrays, tasks and functions, classes, inheritance'],
+['Digital electronics','Combinational and sequential logic, counters, registers, memory-based designs'],
+['Protocols','UART'],
+['Programming basics','C, Python'],
+['EDA tools','QuestaSim, ModelSim, Xilinx Vivado']
+].map(([a,b])=>`<div class="row"><dt>${a}</dt><dd>${b}</dd></div>`).join('');
+
+$('pr').innerHTML=[
+['Asynchronous FIFO','async-fifo-verilog',['Data transfer between independent read and write clock domains','FIFO memory, pointers, full/empty detection and CDC synchronization','Behavior studied through RTL simulation']],
+['UART protocol design and verification','UART-Protocol-Design-Verilog',['FSM-based transmitter and receiver with configurable baud timing','16x oversampling, parity and stop-bit checks','Verified with a TX-RX loopback testbench and waveforms']],
+['FSM-based packet encoder','packet-encoder-verilog',['Sequences destination address, payload size and data','Payload counting and XOR parity generation','Testbench simulation and waveform analysis']],
+['Four-way traffic light controller','',['Eight-state FSM with clock-based timing','Signal sequence checked in simulation']],
+['Digital voting machine','',['Vote counting and result display','Multiple-input error detection and LED status feedback']]
+].map(([t,r,l])=>`<article><h3>${t}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>${r?`<a href="https://github.com/rohithkumar515/${r}" target="_blank" rel="noopener">View code on GitHub</a>`:''}</article>`).join('');
+
+$('pr').prepend($('pr').children[1]);
+addEventListener('scroll',()=>{const h=document.documentElement;$('bar').style.transform=`scaleX(${h.scrollTop/(h.scrollHeight-h.clientHeight||1)})`},{passive:true});
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target);setTimeout(()=>e.target.classList.remove('rv','in'),700)}}));
+document.querySelectorAll('section:not(#about) h2,article,.row,.time').forEach(e=>{e.classList.add('rv');rv.observe(e)})}
+// UART frame for "R"
+const bits=[1,0,0,1,0,0,1,0,1,0,1,1,1],names=['idle','start','d0','d1','d2','d3','d4','d5','d6','d7','par','stop','idle'];
+let p='',g='';bits.forEach((v,i)=>{const x=i*50+5,y=v?20:65;p+=(i?'L':'M')+x+' '+y+'H'+(x+50);
+g+=`<path d="M${x} 10V75" stroke="var(--line)"/><text x="${x+25}" y="94" text-anchor="middle" font-size="12" fill="var(--mute)">${names[i]}</text>`});
+$('wave').innerHTML=g+`<path id="trace" pathLength="1" d="${p}" fill="none" stroke="var(--accent)" stroke-width="3"/>`;
+
+const links=[...document.querySelectorAll('nav a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-30% 0px -60% 0px'});
+document.querySelectorAll('section,footer').forEach(s=>io.observe(s));
+</script>
+</body>
+</html>
