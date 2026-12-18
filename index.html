@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gurram Rohith Kumar | Design Verification Engineer</title>
+<meta name="claude:search" content="Portfolio of Gurram Rohith Kumar, an entry-level VLSI design verification engineer. Dark hardware-lab theme with an animated chip mascot, live playable demos of a voting machine, UART, FIFO, traffic light and packet encoder, skills, FPGA work, IEEE paper and contacts.">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f6fb;--panel:#fff;--ink:#0f2038;--mute:#4b5f79;--line:#d0dce9;--ac:#087a52;--a2:#0b68a3;--on:#fff;--bad:#c62f3d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#070d17;--panel:#0e1726;--ink:#e6eef8;--mute:#93a7c1;--line:#203149;--ac:#39f5a6;--a2:#4cc9ff;--on:#04110c;--bad:#ff6b7a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#070d17;--panel:#0e1726;--ink:#e6eef8;--mute:#93a7c1;--line:#203149;--ac:#39f5a6;--a2:#4cc9ff;--on:#04110c;--bad:#ff6b7a;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(60px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 "JetBrains Mono",ui-monospace,monospace}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:12}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;margin:0;line-height:1.15}
+h1{font-size:clamp(2.4rem,7vw,4.6rem)}h2{font-size:clamp(1.6rem,4vw,2.2rem)}h3{font-size:1.1rem}
+a{color:var(--ac)}:focus-visible{outline:3px solid var(--a2);outline-offset:3px}
+#bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;width:100%;height:3px;background:linear-gradient(90deg,var(--ac),var(--a2));transform:scaleX(0);transform-origin:left;z-index:14}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;display:flex;gap:22px;overflow-x:auto;white-space:nowrap;padding:14px max(20px,calc(50% - 540px));background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav a{color:var(--mute);text-decoration:none;font-size:.85rem}nav a:hover,nav a.on{color:var(--ac)}
+main,footer{max-width:1080px;margin:auto;padding:0 20px}
+section{padding:72px 0}
+.lab{color:var(--ac);font-size:.8rem;margin-bottom:8px}.lab::before{content:"// "}
+.sub{color:var(--mute);max-width:64ch;margin:12px 0 32px}
+.btn,.lnk{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border:1px solid var(--ac);border-radius:8px;color:var(--ac);background:none;font:600 .85rem "JetBrains Mono",monospace;text-decoration:none;cursor:pointer;transition:.25s}
+.btn.main{background:var(--ac);color:var(--on)}
+.lnk::after{content:"\2197";transition:transform .2s}
+.btn:hover,.lnk:hover{background:var(--ac);color:var(--on);transform:translateY(-2px);box-shadow:0 8px 20px color-mix(in srgb,var(--ac) 30%,transparent)}.lnk:hover::after{transform:translate(3px,-3px)}
+.btn:disabled{opacity:.4;pointer-events:none}.btns{display:flex;flex-wrap:wrap;gap:10px}
+header{position:relative;overflow:hidden;display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:center;max-width:1080px;margin:auto;padding:72px 20px 48px;min-height:80vh}
+header::before{content:"";position:absolute;inset:0 -50vw;z-index:-1;background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/100% 40px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/40px 100%;opacity:.45;animation:gm 14s linear infinite;-webkit-mask:radial-gradient(circle at 70% 40%,#000,transparent 70%);mask:radial-gradient(circle at 70% 40%,#000,transparent 70%)}
+@keyframes gm{to{background-position:40px 40px,40px 40px}}
+.role{font-size:1.15rem;color:var(--a2);margin:16px 0;min-height:1.7em}.cur{display:inline-block;width:9px;height:1.1em;background:var(--ac);vertical-align:text-bottom;margin-left:3px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.lead{color:var(--mute);max-width:56ch;margin-bottom:24px}
+.stats{display:flex;flex-wrap:wrap;gap:20px 40px;margin-top:36px}.stats b{display:block;font:700 1.6rem "Space Grotesk",sans-serif;color:var(--ac)}.stats span{color:var(--mute);font-size:.8rem}
+#mascot{position:relative;justify-self:center;width:min(280px,70vw);animation:fl 4s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-12px)}}
+#bub{position:absolute;top:-6px;right:-10px;background:var(--panel);border:1px solid var(--ac);border-radius:12px 12px 12px 2px;padding:6px 12px;font-size:.78rem}
+.eye{transform-box:fill-box;transform-origin:center;animation:bk 5s infinite}@keyframes bk{93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+#ant{animation:pu 1.6s infinite}@keyframes pu{50%{opacity:.3}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:6px;padding:3px 11px;font-size:.8rem;transition:.2s}.chip:hover{border-color:var(--ac);color:var(--ac);transform:translateY(-2px)}
+.sg{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))}.sg h3{font-size:.95rem;color:var(--a2);margin-bottom:10px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.tabs .btn.on{background:var(--ac);color:var(--on)}
+#stage{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;min-height:340px}
+#stage p{color:var(--mute);margin:0 0 16px;font-size:.85rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+.seg{font:700 2rem "JetBrains Mono",monospace;color:var(--ac);min-width:52px;text-align:center;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:2px 10px}
+.vc{flex:1 1 130px;text-align:center}.vc small{display:block;color:var(--mute)}
+.bar{height:8px;border-radius:4px;background:var(--bg);margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ac);transition:width .4s}
+.led{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--line);vertical-align:middle;margin-right:6px}.led.on{background:var(--ac);box-shadow:0 0 10px var(--ac)}.led.bad.on{background:var(--bad);box-shadow:0 0 10px var(--bad)}
+.bits{display:flex;flex-wrap:wrap;gap:6px}.bit{width:44px;padding:6px 0;text-align:center;border:1px solid var(--line);border-radius:6px;transition:.2s}.bit small{display:block;font-size:.6rem;color:var(--mute)}.bit.h{border-color:var(--ac);color:var(--ac);background:color-mix(in srgb,var(--ac) 12%,transparent)}.bit.cur{box-shadow:0 0 12px var(--ac);transform:translateY(-4px)}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:18px 0}.slot{font-size:.8rem;word-break:break-all;border:1px solid var(--line);border-radius:6px;padding:14px 0 6px;text-align:center;position:relative;min-height:62px;transition:.25s}.slot.f{border-color:var(--ac);color:var(--ac);background:color-mix(in srgb,var(--ac) 10%,transparent)}.slot em{position:absolute;top:1px;left:4px;font-size:.6rem;color:var(--a2);font-style:normal}.slot u{position:absolute;bottom:1px;right:4px;font-size:.6rem;color:var(--bad);text-decoration:none}
+input[type=text],select{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:8px 10px;font:inherit;width:140px}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.rd{border:1px solid var(--line);border-radius:10px;padding:12px;text-align:center}.rd.go{border-color:var(--ac)}
+.lamp{display:block;width:22px;height:22px;border-radius:50%;margin:6px auto;background:var(--line);transition:.3s}.lamp.r.on{background:#ff4d5e;box-shadow:0 0 12px #ff4d5e}.lamp.y.on{background:#ffc928;box-shadow:0 0 12px #ffc928}.lamp.g.on{background:#2cf59a;box-shadow:0 0 12px #2cf59a}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;align-items:flex-start;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:var(--ac);box-shadow:0 18px 36px color-mix(in srgb,var(--ac) 14%,transparent)}
+.card ul{padding-left:18px;color:var(--mute);flex:1;font-size:.85rem}.card .chips{margin-bottom:14px}
+.tm{border-left:2px solid var(--ac);padding:0 0 28px 22px;position:relative}.tm::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--ac);box-shadow:0 0 10px var(--ac)}.tm p{margin:4px 0;color:var(--mute);font-size:.88rem}.tm .d{color:var(--a2)}
+.pub{border:1px solid var(--ac);border-radius:14px;padding:28px;background:linear-gradient(135deg,color-mix(in srgb,var(--ac) 10%,var(--panel)),var(--panel))}.pub p{color:var(--mute)}
+footer{padding-block:64px;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.ln{display:grid;grid-template-columns:36px 1fr 190px;gap:10px;align-items:center;margin:8px 0}.tr{position:relative;height:34px;border-bottom:2px dashed var(--line);transition:border-color .3s}.ln.on .tr{border-color:var(--ac)}.tk{position:absolute;top:2px;left:0;padding:3px 9px;border:1px solid var(--ac);border-radius:6px;background:var(--panel);color:var(--ac);font-size:.78rem;animation:tk .75s linear forwards}@keyframes tk{to{left:calc(100% - 66px)}}.dn{border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:.72rem;color:var(--mute);transition:.3s}.dn.ok{border-color:var(--ac);color:var(--ac);box-shadow:0 0 14px color-mix(in srgb,var(--ac) 40%,transparent)}@media(max-width:760px){.ln{grid-template-columns:30px 1fr 120px}}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(max-width:760px){header{grid-template-columns:1fr;padding-top:40px}#mascot{order:-1}.tl{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<nav><a href="#top">Home</a><a href="#skills">Skills</a><a href="#lab">Demos</a><a href="#projects">Projects</a><a href="#exp">Experience</a><a href="#pub">Publication</a><a href="#cred">Credentials</a><a href="#contact">Contact</a></nav>
+<header id="top">
+<div>
+<p class="lab" style="margin:0">hello_world</p>
+<h1>Gurram<br>Rohith Kumar</h1>
+<p class="role"><span id="typed"></span><i class="cur"></i></p>
+<p class="lead">B.Tech ECE graduate (2026) building Verilog testbenches, simulating RTL and debugging with waveforms. Training in Advanced SoC Design and Verification at KT Semicon. Looking for an entry-level design verification role in VLSI.</p>
+<div class="btns"><a class="btn main" href="#lab">View interactive demos</a><a class="lnk" href="https://ieeexplore.ieee.org/document/11824735" target="_blank" rel="noopener">IEEE paper</a><a class="lnk" href="https://github.com/rohithkumar515" target="_blank" rel="noopener">GitHub</a><a class="lnk" href="https://www.linkedin.com/in/gurramrohithkumar05" target="_blank" rel="noopener">LinkedIn</a></div>
+<div class="stats"><div><b data-since="2026-06"></b><span>SoC verification training</span></div><div><b>5</b><span>hardware projects</span></div><div><b>1</b><span>IEEE publication</span></div><div><b>8.16</b><span>B.Tech CGPA</span></div></div>
+</div>
+<div id="mascot"><div id="bub">Hi, I am Chippy</div>
+<svg viewBox="0 0 220 240" role="img" aria-label="Friendly chip mascot whose eyes follow your cursor"><g id="pins" stroke="var(--a2)" stroke-width="5" stroke-linecap="round"></g>
+<rect x="40" y="55" width="140" height="140" rx="20" fill="var(--panel)" stroke="var(--ac)" stroke-width="3"/><rect x="56" y="71" width="108" height="108" rx="10" fill="none" stroke="var(--line)"/>
+<line x1="110" y1="55" x2="110" y2="28" stroke="var(--ac)" stroke-width="3"/><circle id="ant" cx="110" cy="22" r="7" fill="var(--ac)"/>
+<g class="eye"><circle cx="86" cy="112" r="17" fill="#fff"/><circle class="pp" cx="86" cy="112" r="8" fill="#0b1b2e"/></g><g class="eye"><circle cx="134" cy="112" r="17" fill="#fff"/><circle class="pp" cx="134" cy="112" r="8" fill="#0b1b2e"/></g>
+<path d="M92 142Q110 158 128 142" fill="none" stroke="var(--ac)" stroke-width="4" stroke-linecap="round"/><text x="110" y="173" text-anchor="middle" font-size="13" font-weight="700" fill="var(--a2)" font-family="JetBrains Mono,monospace">DV</text></svg></div>
+</header>
+<main>
+<section id="skills"><p class="lab">skills</p><h2>Toolbox</h2><p class="sub">Verification first, RTL and FPGA to back it up.</p><div class="sg" id="sk"></div></section>
+<section id="lab"><p class="lab">demos</p><h2>Interactive project demonstrations</h2><p class="sub">Simplified browser models of designs from my work, built to illustrate how each one behaves.</p>
+<div class="tabs" id="tabs"></div><div id="stage"></div></section>
+<section id="projects"><p class="lab">projects</p><h2>Project details</h2><p class="sub">All designs in Verilog HDL unless noted.</p><div class="sg" id="pr"></div></section>
+<section id="exp"><p class="lab">experience</p><h2>Training and education</h2><br>
+<div class="tm"><h3>Advanced SoC Design and Verification Trainee</h3><p>KT Semicon</p><p class="d">Jun 2026 – Present (<span data-since="2026-06"></span>)</p><p>Strengthening RTL design, digital systems and simulation-based functional verification. Practicing Verilog RTL coding, testbench development, simulation and waveform debugging.</p></div>
+<div class="tm"><h3>B.Tech, Electronics and Communication Engineering</h3><p>T K R College of Engineering and Technology</p><p class="d">2022 – 2026 · CGPA 8.16/10</p></div>
+<div class="tm"><h3>Intermediate, Telangana State Board</h3><p>Pragathi Junior College</p><p class="d">2020 – 2022 · 88%</p></div></section>
+<section id="pub"><p class="lab">publication</p><h2>Published research</h2><br>
+<div class="pub"><h3>Design of Voting Machine using Verilog HDL</h3><p>Presented at the 1st IEEE International Conference on Intelligent Electronics &amp; Computational System (IECS 2026), VIT Bhopal University, 17–18 July 2026. Received the IEEE Certificate of Presentation.</p><div class="btns"><a class="btn main" href="https://ieeexplore.ieee.org/document/11824735" target="_blank" rel="noopener">Read on IEEE Xplore</a><a class="lnk" href="https://drive.google.com/file/d/1hlaYHWItyjQSfVR9jfBtcD0s5uGygLOM/view?usp=sharing" target="_blank" rel="noopener">Paper copy</a></div></div></section>
+<section id="cred"><p class="lab">credentials</p><h2>Certifications</h2><br><div class="sg" id="ce"></div></section>
+</main>
+<footer id="contact"><p class="lab">contact</p><h2>Let’s verify something together</h2><p class="sub">Open to entry-level design verification roles in VLSI.</p>
+<div class="btns"><a class="btn main" href="mailto:kumargurramrohith@gmail.com">kumargurramrohith@gmail.com</a><a class="lnk" href="tel:+919014659405">+91 9014659405</a><a class="lnk" href="https://www.linkedin.com/in/gurramrohithkumar05" target="_blank" rel="noopener">LinkedIn</a><a class="lnk" href="https://github.com/rohithkumar515" target="_blank" rel="noopener">GitHub</a></div></footer>
+<script>
+const $=i=>document.getElementById(i),H=(a,...v)=>a.reduce((s,x,i)=>s+x+(v[i]??''),'');
+function since(s){const[y,m]=s.split('-').map(Number),d=new Date(),t=(d.getFullYear()-y)*12+d.getMonth()-m+2,a=Math.floor(t/12),b=t%12;return[a?a+(a>1?' yrs':' yr'):'',b?b+(b>1?' mos':' mo'):''].join(' ').trim()}
+document.querySelectorAll('[data-since]').forEach(e=>e.textContent=since(e.dataset.since));
+// typed roles
+const roles=['Design Verification Engineer','SystemVerilog testbenches','Waveform debugging','FPGA prototyping on Zybo Z7-10'];let ri=0,ci=0,del=0;
+(function ty(){const w=roles[ri],t=$('typed');t.textContent=w.slice(0,ci);if(!del&&ci<w.length){ci++;setTimeout(ty,70)}else if(!del){del=1;setTimeout(ty,1400)}else if(ci>0){ci--;setTimeout(ty,35)}else{del=0;ri=(ri+1)%roles.length;setTimeout(ty,300)}})();
+// mascot
+$('pins').innerHTML=[75,100,125,150].map(y=>`<path d="M40 ${y}H24M180 ${y}H196"/>`).join('')+[70,95,125,150].map(x=>`<path d="M${x+15} 55V42M${x+15} 195V208"/>`).join('');
+addEventListener('pointermove',e=>{const r=$('mascot').getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),k=Math.min(6,Math.hypot(dx,dy)/40),a=Math.atan2(dy,dx);document.querySelectorAll('.pp').forEach(p=>p.style.transform=`translate(${Math.cos(a)*k}px,${Math.sin(a)*k}px)`)});
+const say=['Hi, I am Chippy','Try the live demos below','Scoreboard: all matched','Debugging waveforms...'];let si=0;setInterval(()=>$('bub').textContent=say[si=++si%say.length],3200);
+// skills / projects / certs
+const SK={'Design verification':['Functional verification','Testbench development','Directed testing','RTL simulation','Functional checking','Waveform analysis','RTL debugging'],
+'SystemVerilog':['Data types','Dynamic arrays','Associative arrays','Queues','Tasks and functions','Classes','Inheritance','Polymorphism','Interfaces','Modports','Clocking blocks','Virtual interfaces','Randomization and constraints','Mailboxes','Semaphores','Events','Fork-join','Assertions (SVA)','Functional coverage','Covergroups','Coverpoints','Cross coverage'],
+'HDL and RTL design':['Verilog HDL','RTL coding','FSM','FIFO architecture','Clock-domain crossing','Clock and reset'],
+'Digital electronics':['Combinational logic','Sequential logic','Counters','Registers','Memory-based designs'],
+'FPGA platform':['Zybo Z7-10 (Zynq-7000)','Bitstream generation','XDC constraints','On-board validation'],
+'Tools, protocol, languages':['QuestaSim','ModelSim','Xilinx Vivado','UART','C (basics)','Python (basics)']};
+$('sk').innerHTML=Object.entries(SK).map(([k,v])=>`<div class="rv"><h3>${k}</h3><div class="chips">${v.map(x=>`<span class="chip">${x}</span>`).join('')}</div></div>`).join('');
+const G='https://github.com/rohithkumar515/';
+$('pr').innerHTML=[['UART Protocol Design and Verification',['Verilog','FSM','Testbench'],['FSM-based transmitter and receiver with configurable baud-rate timing','Start, data, parity and stop bit handling, 16x oversampling, parity and stop-bit checks','TX-RX loopback testbench with waveform analysis'],'UART-Protocol-Design-Verilog'],
+['Asynchronous FIFO Design',['Verilog','CDC'],['Data transfer between independent read and write clock domains','FIFO memory, read/write pointers, full and empty detection, pointer synchronization','Control logic studied through RTL simulation'],'async-fifo-verilog'],
+['FSM-Based Packet Encoder',['Verilog','FSM','Testbench'],['FSM sequencing destination address, payload size and payload data','Payload counting, packet output control and XOR-based parity','Testbench and waveform analysis'],'packet-encoder-verilog'],
+['Four-Way Traffic Light Controller',['Verilog','FSM'],['Eight-state FSM with clock-based timing','Signal sequence verified in simulation'],''],
+['Digital Voting Machine',['Verilog','IEEE paper'],['Vote counting, result display and multiple-input error detection','LED status feedback; presented at IECS 2026'],'']]
+.map(([t,c,l,r])=>`<div class="card rv"><div class="chips">${c.map(x=>`<span class="chip">${x}</span>`).join('')}</div><h3>${t}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>${r?`<a class="lnk" href="${G+r}" target="_blank" rel="noopener">Source on GitHub</a>`:''}</div>`).join('');
+$('ce').innerHTML=[['System Design Through Verilog','NPTEL · 8 weeks · score 80%','16rakIYPJmRZ4gIMnoNtcrssP25D3irHQ'],['VLSI Design Training','Internshala · 8 weeks · top performer · score 90%','12h2f1lY22Q63YOVpcwuP7W2aXKB1rJlt'],['VLSI for Beginners','NIELIT · 5 days · May 2025','17S7sYqTbSnhGpiCrmhlN0r3r2A5EyMev']]
+.map(([t,s,i])=>`<div class="card rv"><h3>${t}</h3><p style="color:var(--mute);flex:1">${s}</p><a class="lnk" href="https://drive.google.com/file/d/${i}/view?usp=sharing" target="_blank" rel="noopener">Open certificate</a></div>`).join('');
+// ===== live demos =====
+let cur,D;const par=n=>[...n.toString(2)].filter(x=>x=='1').length%2;
+const esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),hex=n=>n.toString(16).padStart(2,'0').toUpperCase(),bin=(n,w)=>n.toString(2).padStart(w,'0');
+const demos={
+vote:{n:'Voting machine',s:{c:[0,0,0,0],m:0,e:0,f:0},
+ v(){const s=this.s,N=['A','B','C','D'],t=s.c.reduce((a,b)=>a+b,0)||1,mx=Math.max(...s.c),w=N.filter((_,i)=>s.c[i]==mx);return H`<p>Mode 0 accepts votes: every accepted vote lights all 8 LEDs as confirmation. Mode 1 displays the tally. Simulating multiple inputs shows the error detection.</p><div class="row"><button class="btn ${s.m?'':'on'}" data-a="m0">Mode 0 · cast vote</button><button class="btn ${s.m?'on':''}" data-a="m1">Mode 1 · display votes</button></div><div class="row" aria-label="8-bit LED array">${[0,1,2,3,4,5,6,7].map(()=>`<i class="led ${s.f?'on':''}"></i>`).join('')}<small style="color:var(--mute)">LED[7:0]</small><span style="margin-left:auto"><i class="led bad ${s.e?'on':''}"></i>ERROR</span></div>${s.m?`<div class="row">${N.map((n,i)=>`<div class="vc"><small>Candidate ${n}</small><div class="seg">${String(s.c[i]).padStart(2,'0')}</div><div class="bar"><i style="width:${s.c[i]/t*100}%"></i></div></div>`).join('')}</div><p style="color:var(--ac)">${mx?(w.length>1?'Tie: Candidates '+w.join(' and '):'Leading: Candidate '+w[0]+' with '+mx+' votes'):'No votes recorded.'}</p>`:`<div class="row">${N.map((n,i)=>`<button class="btn" data-a="v${i}">Candidate ${n}</button>`).join('')}<button class="btn" data-a="x">Simulate multiple inputs</button></div><p>${s.e?'Multiple inputs detected, vote rejected.':''}</p>`}<div class="row"><button class="btn" data-a="z">Reset</button></div>`},
+ a(k){const s=this.s;s.e=0;if(k=='m0'||k=='m1'){s.m=+k[1];s.f=0}if(k=='z'){s.c=[0,0,0,0];s.f=0}if(k=='x')s.e=1;if(k[0]=='v'&&!s.m){s.c[+k[1]]++;s.f=1;clearTimeout(this.t);this.t=setTimeout(()=>{s.f=0;if(D===this)draw()},900)}},stop(){clearTimeout(this.t)}},
+uart:{n:'UART',s:{ch:'R',bad:0,i:-1,f:[],rx:''},
+ v(){const s=this.s,N=['start','d0','d1','d2','d3','d4','d5','d6','d7','par','stop'];return H`<p>Type one character and send it. The transmitter builds an 8E1 frame bit by bit and the receiver checks parity. Tick the box to corrupt the parity bit.</p><div class="row"><input type="text" id="ch" maxlength="1" value="${s.ch}" aria-label="Character"><label><input type="checkbox" id="bad" ${s.bad?'checked':''}> inject parity error</label><button class="btn main" data-a="s">Transmit</button></div><div class="bits">${N.map((n,i)=>`<div class="bit ${s.f[i]!==undefined&&i<=s.i?'h':''} ${i==s.i?'cur':''}"><small>${n}</small>${s.f[i]!==undefined&&i<=s.i?s.f[i]:'-'}</div>`).join('')}</div><p style="margin-top:16px">RX: <b style="color:${s.rx.includes('ERROR')?'var(--bad)':'var(--ac)'}">${s.rx||'waiting'}</b></p>`},
+ a(k){if(k!='s')return;const s=this.s,c=s.ch.charCodeAt(0)&255,d=[...bin(c,8)].reverse().map(Number),p=par(c)^s.bad;s.f=[0,...d,p,1];s.i=-1;s.rx='receiving...';clearInterval(this.t);this.t=setInterval(()=>{s.i++;if(s.i>10){clearInterval(this.t);s.rx=par(c)^p?'PARITY ERROR, frame dropped':'received "'+String.fromCharCode(c)+'" (0x'+hex(c)+'), parity OK'}draw()},320)},
+ stop(){clearInterval(this.t)},inp(e){if(e.id=='ch')this.s.ch=e.value||' ';if(e.id=='bad')this.s.bad=e.checked?1:0}},
+fifo:{n:'Async FIFO',s:{m:Array(8).fill(null),w:0,r:0,o:'-',msg:'',t:'HELLO'},
+ v(){const s=this.s,full=((s.w-s.r)&15)==8,emp=s.w==s.r,g=p=>bin(p^(p>>1),4);return H`<p>Type a message and write it into the 8-deep FIFO, then read messages back in the order they were written. Pointers are 4 bits wide; the extra bit separates full from empty, and Gray-coded values are what cross the clock domain.</p><div class="row"><input type="text" id="msg" maxlength="8" value="${esc(s.t)}" aria-label="Message to write"><button class="btn main" data-a="w">Write</button><button class="btn" data-a="r">Read</button><button class="btn" data-a="z">Reset</button></div><div class="slots">${s.m.map((v,i)=>`<div class="slot ${v!=null?'f':''}">${i==s.w%8?'<em>WR</em>':''}${v!=null?esc(v):'--'}${i==s.r%8?'<u>RD</u>':''}</div>`).join('')}</div><div class="row"><span><i class="led bad ${full?'on':''}"></i>FULL</span><span><i class="led ${emp?'on':''}"></i>EMPTY</span></div><p>wr_ptr ${bin(s.w,4)} (gray ${g(s.w)}) · rd_ptr ${bin(s.r,4)} (gray ${g(s.r)})<br>last read: <b style="color:var(--ac)">${esc(s.o)}</b> ${s.msg}</p>`},
+ a(k){const s=this.s;s.msg='';if(k=='z'){s.m.fill(null);s.w=s.r=0;s.o='-'}if(k=='w'){if(((s.w-s.r)&15)==8)s.msg='(write blocked, FIFO full)';else if(!s.t.trim())s.msg='(enter a message first)';else{s.m[s.w%8]=s.t;s.w=(s.w+1)&15}}if(k=='r'){if(s.w==s.r)s.msg='(read blocked, FIFO empty)';else{s.o=s.m[s.r%8];s.m[s.r%8]=null;s.r=(s.r+1)&15}}},inp(e){this.s.t=e.value}},
+tl:{n:'Traffic light FSM',s:{i:0,run:1},
+ v(){const s=this.s,R=['North','East','South','West'],g=s.i>>1,y=s.i&1;return H`<p>Eight-state FSM: each road gets a green state followed by a yellow state. Current state <b style="color:var(--ac)">S${s.i}</b>.</p><div class="tl">${R.map((n,k)=>`<div class="rd ${k==g&&!y?'go':''}"><b>${n}</b><i class="lamp r ${k==g?'':'on'}"></i><i class="lamp y ${k==g&&y?'on':''}"></i><i class="lamp g ${k==g&&!y?'on':''}"></i></div>`).join('')}</div><div class="row"><button class="btn main" data-a="p">${s.run?'Pause':'Run'}</button><button class="btn" data-a="n">Step</button></div>`},
+ a(k){const s=this.s;if(k=='p')s.run^=1;if(k=='n'){s.run=0;s.i=(s.i+1)%8}},
+ start(){clearInterval(this.t);this.t=setInterval(()=>{if(this.s.run){this.s.i=(this.s.i+1)%8;draw()}},1100)},stop(){clearInterval(this.t)}},
+pkt:{n:'Packet encoder',s:{a:2,t:'VLSI',go:0,k:-1,q:[],sa:0},
+ b(){const s=this.s,p=[...s.t].map(c=>c.charCodeAt(0)&255),h=(p.length<<2)|s.a,x=p.reduce((a,b)=>a^b,h);return{p,h,x,all:[h,...p,x]}},
+ o(){const{p,h,x}=this.b(),s=this.s;return`<div class="bits">${[['header',h],...p.map((b,i)=>['data'+i,b]),['parity',x]].map(([n,b])=>`<div class="bit h" style="width:74px"><small>${n}</small>0x${hex(b)}</div>`).join('')}</div><p style="margin-top:14px">header = {length ${p.length}, address ${s.a}} · parity = XOR of every byte = ${bin(x,8)}</p>`},
+ v(){const s=this.s,L=s.q.length,done=!s.go&&L>0&&s.k>=L;return H`<p>Choose a destination address and enter a payload. Send transmits the frame (header, payload bytes, XOR parity) to the selected address; other addresses ignore it.</p><div class="row"><select id="ad" aria-label="Address">${[0,1,2,3].map(i=>`<option value="${i}" ${i==s.a?'selected':''}>address ${i}</option>`).join('')}</select><input type="text" id="tx" maxlength="8" value="${esc(s.t)}" aria-label="Payload"><button class="btn main" data-a="send" ${s.go?'disabled':''}>Send packet</button></div><div id="po">${this.o()}</div><div style="margin-top:18px">${[0,1,2,3].map(i=>{const sel=(s.go||done)&&i==s.sa;return`<div class="ln ${sel?'on':''}"><b>TX</b><div class="tr">${s.go&&sel&&s.k<L?`<span class="tk">0x${hex(s.q[s.k])}</span>`:''}</div><div class="dn ${sel&&done?'ok':''}">Addr ${i}<br>${sel?(done?'frame accepted, XOR check 0x00':'receiving '+Math.min(s.k,L)+'/'+L):(s.go?'address mismatch, ignored':'idle')}</div></div>`}).join('')}</div>`},
+ a(k){const s=this.s;if(k!='send'||s.go)return;s.q=this.b().all;s.sa=s.a;s.k=0;s.go=1;clearInterval(this.t);this.t=setInterval(()=>{s.k++;if(s.k>=s.q.length){s.go=0;clearInterval(this.t)}draw()},800)},
+ stop(){clearInterval(this.t);this.s.go=0;this.s.k=-1;this.s.q=[]},
+ inp(e){if(e.id=='ad')this.s.a=+e.value;else this.s.t=e.value;$('po').innerHTML=this.o()}}};
+function draw(){$('stage').innerHTML=D.v()}
+function pick(k){D&&D.stop&&D.stop();cur=k;D=demos[k];draw();D.start&&D.start();document.querySelectorAll('#tabs .btn').forEach(b=>b.classList.toggle('on',b.dataset.k==k))}
+$('tabs').innerHTML=Object.entries(demos).map(([k,d])=>`<button class="btn" data-k="${k}">${d.n}</button>`).join('');
+$('tabs').onclick=e=>{const b=e.target.closest('[data-k]');b&&pick(b.dataset.k)};
+$('stage').onclick=e=>{const b=e.target.closest('[data-a]');if(b){D.a(b.dataset.a);draw()}};
+$('stage').oninput=e=>D.inp&&D.inp(e.target);
+pick('vote');
+// scroll effects
+addEventListener('scroll',()=>{const h=document.documentElement;$('bar').style.transform=`scaleX(${h.scrollTop/(h.scrollHeight-h.clientHeight||1)})`},{passive:true});
+const links=[...document.querySelectorAll('nav a')],io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash=='#'+e.target.id))}),{rootMargin:'-35% 0px -55% 0px'});
+document.querySelectorAll('header,section,footer').forEach(s=>io.observe(s));
+const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv,.tm').forEach(e=>{e.classList.add('rv');rv.observe(e)});
+</script>
+</body>
+</html>
